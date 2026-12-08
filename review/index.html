@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f6f2">
+<title>영어 한 장 · 기말 지문 총정리</title>
+<meta name="description" content="영어 기말고사 58개 지문 주제, 제목, 순서, 문장 삽입 복습 노트">
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap top-inner"><a class="brand" href="./"><span class="brand-icon">E<span>.</span></span><span>영어 한 장 <small> / FINAL REVIEW</small></span></a><span class="edition">기말고사 대비</span></div></header>
+<main class="wrap">
+<section class="hero">
+<div class="hero-copy"><div class="eyebrow"><span class="live-dot"></span> ENGLISH II · 독해 복습</div><h1>지문의 핵심,<br>한 번에 <em>정리.</em></h1><p>주제부터 제목, 글의 흐름, 순서·삽입 단서까지.<br class="desktop"> 시험 직전에도 빠르게 복습할 수 있는 58개 지문 노트.</p></div>
+<div class="hero-stats"><div class="stat-top"><div><span class="little-label">나의 복습 진도</span><div class="big-count"><span id="doneCount">0</span><span class="denom"> / 58</span></div></div><div class="ring" id="ring"><span id="percent">0%</span></div></div><div class="track"><div id="progressBar"></div></div><div class="stat-foot"><span>복습 완료한 지문</span><span id="reviewCount">다시 볼 지문 0개</span></div></div>
+</section>
+<nav class="tabs" aria-label="복습 모드"><button data-mode="notes" class="tab active">정리 노트 <span>58</span></button><button data-mode="quiz" class="tab">주제 암기 <span>↗</span></button><button data-mode="review" class="tab">다시 보기 <span id="reviewTabCount">0</span></button></nav>
+<section class="section-controls"><div class="control-title"><div><div class="mini-label">01 / 시험 범위</div><h2>어떤 지문을 볼까?</h2></div><div class="search-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="주제, 단어, 번호 검색" aria-label="지문 검색" autocomplete="off"></div></div><div id="filters" class="filters"></div></section>
+<section id="content" aria-live="polite"></section>
+<footer><div class="footer-mark">E. <span>영어 한 장</span></div><p>교과서 영어Ⅱ 능률(오), 2027학년도 수능특강 영어, 2026년 고2 10월 전국연합학력평가를 바탕으로 만든 복습용 요약입니다. 영어 주제·제목은 이해를 돕기 위한 정리이며 실제 선지와 다를 수 있습니다. 사진 문제 정답은 해당 변형 문제의 번호 기준입니다. 복습 진도는 이 브라우저에만 저장됩니다.</p><a href="https://files-scs.pstatic.net/2026/10/24/jpWlyxWYUf/2026%EB%85%84%2010%EC%9B%94%20%EA%B3%A02%20%EB%AC%B8%EC%A0%9C.pdf" target="_blank" rel="noopener">10월 모의고사 원문 PDF ↗</a><span class="foot-end">꾸준히 한 지문씩.</span></footer>
+</main>
+<div id="toast" role="status"></div>
+</body>
+</html>
